@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -38,11 +37,13 @@
             left: 0;
             right: 0;
             z-index: 1000;
-            backdrop-filter: blur(10px);
+            background: transparent;
+            backdrop-filter: blur(4px);
             transition: all 0.3s ease;
         }
 
         #top-header.scrolled {
+            background: rgba(29, 20, 17, 0.78);
             box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
         }
 
@@ -60,6 +61,7 @@
             align-items: center;
             text-decoration: none;
             color: #fff;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
         }
 
         .emblem {
@@ -96,6 +98,7 @@
             font-weight: 500;
             padding: 8px 12px;
             border-radius: 6px;
+            text-shadow: 0 2px 7px rgba(0, 0, 0, 0.55);
             transition: all 0.3s ease;
         }
 
@@ -151,7 +154,7 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: url('images/01-hero-banner/red-farmland-hero.jpg') center/cover no-repeat;
+            background: url('images/01-hero-banner/red-farmland-hero.jpg?v=3') center/cover no-repeat;
         }
         
         .hero-bg::before {
@@ -161,6 +164,7 @@
             left: 0;
             right: 0;
             bottom: 0;
+            background: transparent;
         }
 
         .flag-stripe {
@@ -1639,7 +1643,7 @@
                 top: 70px;
                 left: 0;
                 right: 0;
-                background: rgba(222, 41, 16, 0.98);
+                background: rgba(29, 20, 17, 0.94);
                 flex-direction: column;
                 padding: 20px;
                 gap: 0;
@@ -1840,12 +1844,6 @@
             color: #DE2910;
         }
     </style>
-     <link rel="manifest" href="manifest.json">
-    <script>
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('sw.js');
-    }
-    </script>
 </head>
 <body>
 
@@ -1861,7 +1859,6 @@
         </a>
         <nav class="main-nav" id="main-nav">
             <a href="#hero" class="nav-link active">首页</a>
-            <a href="#red-courses" class="nav-link">红课学习</a>
             <a href="#farming-tech" class="nav-link">农技课堂</a>
             <a href="#policies" class="nav-link">助农政策</a>
             <a href="#agri-importance" class="nav-link">农业专栏</a>
@@ -1911,8 +1908,7 @@
         <h1 class="hero-title">红色助农 · 兴农强国</h1>
         <p class="hero-desc">以红色思想为引领，以科技助农为使命<br>让每一位农民的日子越过越红火</p>
         <div class="hero-actions">
-            <a href="#red-courses" class="btn btn-primary">观看红课</a>
-            <a href="#farming-tech" class="btn btn-outline">学习农技</a>
+            <a href="#farming-tech" class="btn btn-primary">学习农技</a>
         </div>
         <div class="hero-stats">
             <div class="stat"><span class="stat-num">14亿</span><span class="stat-label">中国人的饭碗</span></div>
@@ -1926,74 +1922,6 @@
     </div>
 </section>
 
-<!-- 红课学习 -->
-<section id="red-courses" class="section">
-    <div class="container">
-        <div class="section-header">
-            <div class="section-badge">🔴 红课学习</div>
-            <h2 class="section-title">传承红色基因 · 汲取奋进力量</h2>
-            <p class="section-desc">学习党的光辉历程，感悟初心使命，坚定理想信念</p >
-        </div>
-        <div class="video-grid">
-            <div class="video-card" data-link="https://www.bilibili.com/video/BV1mx411m7iL/?share_source=copy_web&vd_source=f71bfe73555f81281ffc8575526df064">
-                <div class="video-thumb">
-                    <div class="video-cover" style="background:url('./party.jpg') center/cover no-repeat;">
-                       
-                        
-                    </div>
-                    <div class="video-play-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
-                    <span class="video-tag red">红色经典</span>
-                </div>
-                <div class="video-body">
-                    <h3 class="video-name">建党伟业</h3>
-                    <p class="video-info">重温中国共产党创建的伟大历程，感受先驱者们的坚定信仰与不屈精神。</p >
-                </div>
-            </div>
-            <div class="video-card" data-link=" https://www.bilibili.com/video/BV1Fs421w7V7/?share_source=copy_web&vd_source=f71bfe73555f81281ffc8575526df064">
-                <div class="video-thumb">
-                    <div class="video-cover" style="background:url('./yuanlongping.jpg') center/cover no-repeat;">
-                     
-                     
-                    </div>
-                    <div class="video-play-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
-                    <span class="video-tag gold">时代楷模</span>
-                </div>
-                <div class="video-body">
-                    <h3 class="video-name">袁隆平：把饭碗牢牢端在自己手中</h3>
-                    <p class="video-info">杂交水稻之父袁隆平院士的感人故事，用一粒种子改变世界。</p >
-                </div>
-            </div>
-            <div class="video-card" data-link="https://www.bilibili.com/video/BV1cU4y1p7rm/?share_source=copy_web&vd_source=f71bfe73555f81281ffc8575526df064">
-                <div class="video-thumb">
-                    <div class="video-cover" style="background:url('./fight against poverty.jpg') center/cover no-repeat;">
-                      
-                       
-                    </div>
-                    <div class="video-play-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
-                    <span class="video-tag red">脱贫攻坚</span>
-                </div>
-                <div class="video-body">
-                    <h3 class="video-name">决战脱贫攻坚</h3>
-                    <p class="video-info">记录中国人类历史上规模最大的脱贫攻坚战，近一亿人脱贫的伟大壮举。</p >
-                </div>
-            </div>
-            <div class="video-card" data-link=" https://www.bilibili.com/video/BV1AH4y1z7JM/?share_source=copy_web&vd_source=f71bfe73555f81281ffc8575526df064">
-                <div class="video-thumb">
-                    <div class="video-cover" style="background:url('./the long march.jpg') center/cover no-repeat;">
-                      
-                        
-                    </div>
-                    <div class="video-play-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
-                    <span class="video-tag red">党史学习</span>
-                </div>
-                <div class="video-body">
-                    <h3 class="video-name">长征：永远在路上</h3>
-                    <p class="video-info">回顾两万五千里长征的壮丽史诗，传承不怕艰难险阻的长征精神。</p >
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
 <!-- 农技课堂 -->
 <section id="farming-tech" class="section section-alt">
     <div class="container">
@@ -2207,9 +2135,10 @@
         <div class="section-header">
             <div class="section-badge">📋 助农政策</div>
             <h2 class="section-title">党旗领航 · 政策惠农</h2>
-            <p class="section-desc">中国共产党始终把"三农"问题作为全党工作的重中之重，持续出台惠农政策，推动农业农村现代化</p >
+            <p class="section-desc">依据截至2026年11月的中央一号文件和农业农村部最新政策清单，从财政补贴、基础设施、金融惠农、产业扶持、科技人才、土地政策、市场流通和社会保障八个维度进行解读。具体申报条件和补贴标准以当地主管部门当年实施方案为准。</p >
         </div>
 
+        <template id="legacy-policies">
         <!-- 时间线 -->
         <div class="timeline">
             <div class="timeline-item">
@@ -2498,6 +2427,158 @@
                     <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 中央文件参考 <span class="arrow">▶</span></button>
                     <div class="policy-doc-list">
                         <a href="https://www.gov.cn/gongbao/content/2021/content_5591402.htm" target="_blank">《关于加快推进乡村人才振兴的意见》</a >
+                    </div>
+                </div>
+            </div>
+        </div>
+        </template>
+
+        <!-- 2026年最新助农政策 -->
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year">2026 · 总体部署</div>
+                    <h3>中央一号文件：锚定农业农村现代化</h3>
+                    <p>把推进乡村全面振兴作为总抓手，提高强农惠农富农政策效能。围绕粮食安全、农业科技、农民增收、乡村建设、人才队伍和农村改革作出系统部署，是2026年“三农”工作的总纲。</p>
+                    <div class="policy-doc-ref">
+                        <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策原文 <span class="arrow">▶</span></button>
+                        <div class="policy-doc-list">
+                            <a href="https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057938.html" target="_blank" rel="noopener">《中共中央 国务院关于锚定农业农村现代化 扎实推进乡村全面振兴的意见》（2026年中央一号文件）</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year">2026 · 直接惠农</div>
+                    <h3>中央财政强农惠农富农政策清单</h3>
+                    <p>稳定实施耕地地力保护、农机购置与应用、玉米大豆生产者、稻谷、农业保险等16项政策。直接补贴通过“一卡通”兑付，补贴对象、范围和标准由省级结合实际细化。</p>
+                    <div class="policy-doc-ref">
+                        <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策原文 <span class="arrow">▶</span></button>
+                        <div class="policy-doc-list">
+                            <a href="https://jcs.moa.gov.cn/gzdt/202603/t20260325_6482635.htm" target="_blank" rel="noopener">《2026年中央财政强农惠农富农政策清单》（农业农村部，2026年3月25日）</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year">2026 · 项目支持</div>
+                    <h3>农业生产、产业和人才项目清单</h3>
+                    <p>聚焦粮油技术推广、高标准农田、种业发展、产业融合、乡村人才培育、基层农技推广、农业信贷担保和农村综合改革，以项目建设带动技术、人才和资金下沉。</p>
+                    <div class="policy-doc-ref">
+                        <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策原文 <span class="arrow">▶</span></button>
+                        <div class="policy-doc-list">
+                            <a href="https://jcs.moa.gov.cn/zcjd/202608/t20260804_6486423.htm" target="_blank" rel="noopener">《2026年中央财政强农惠农富农政策清单2》（农业农村部，2026年7月3日）</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="policy-highlights">
+            <div class="policy-card">
+                <div class="policy-icon">💰</div>
+                <h3>财政补贴类</h3>
+                <p>稳定实施耕地地力保护、农机购置与应用、玉米大豆生产者、稻谷等补贴；支持畜牧良种推广、良种良法和特色产业发展。补贴资金按规定通过“一卡通”兑付到户。</p>
+                <div class="policy-doc-ref">
+                    <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策依据 <span class="arrow">▶</span></button>
+                    <div class="policy-doc-list">
+                        <a href="https://jcs.moa.gov.cn/gzdt/202603/t20260325_6482635.htm" target="_blank" rel="noopener">2026年中央财政强农惠农富农政策清单</a>
+                        <a href="https://jcs.moa.gov.cn/zcjd/202608/t20260804_6486423.htm" target="_blank" rel="noopener">2026年中央财政强农惠农富农政策清单2</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="policy-card">
+                <div class="policy-icon">🏗️</div>
+                <h3>基础设施建设类</h3>
+                <p>推进高标准农田、田块整治、灌排体系、农村供水、电网、公路、通信网络、冷链仓储、寄递物流、危房改造和农村人居环境整治，实施数字乡村行动，改善生产和生活条件。</p>
+                <div class="policy-doc-ref">
+                    <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策依据 <span class="arrow">▶</span></button>
+                    <div class="policy-doc-list">
+                        <a href="https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057938.html" target="_blank" rel="noopener">2026年中央一号文件</a>
+                        <a href="https://jcs.moa.gov.cn/zcjd/202608/t20260804_6486423.htm" target="_blank" rel="noopener">高标准农田和耕地建设政策</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="policy-card">
+                <div class="policy-icon">🏦</div>
+                <h3>金融惠农类</h3>
+                <p>用好专项债、超长期特别国债和支农支小再贷款，支持涉农贷款展期续贷；继续实施16类农产品保险保费补贴，支持省级农担公司聚焦粮油种植开展政策性信贷担保。</p>
+                <div class="policy-doc-ref">
+                    <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策依据 <span class="arrow">▶</span></button>
+                    <div class="policy-doc-list">
+                        <a href="https://jcs.moa.gov.cn/gzdt/202603/t20260325_6482635.htm" target="_blank" rel="noopener">农业保险保费补贴政策</a>
+                        <a href="https://jcs.moa.gov.cn/zcjd/202608/t20260804_6486423.htm" target="_blank" rel="noopener">农业信贷担保服务政策</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="policy-card">
+                <div class="policy-icon">🏭</div>
+                <h3>产业扶持类</h3>
+                <p>支持现代农业产业园、优势特色产业集群、产业强镇、家庭农场和农民合作社提质增效，发展农产品精深加工、乡村旅游和农村电商，完善联农带农和收益分享机制。</p>
+                <div class="policy-doc-ref">
+                    <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策依据 <span class="arrow">▶</span></button>
+                    <div class="policy-doc-list">
+                        <a href="https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057938.html" target="_blank" rel="noopener">县域富民产业和联农带农部署</a>
+                        <a href="https://jcs.moa.gov.cn/zcjd/202608/t20260804_6486423.htm" target="_blank" rel="noopener">农业产业发展和新型经营主体支持政策</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="policy-card">
+                <div class="policy-icon">🧪</div>
+                <h3>科技与人才支持类</h3>
+                <p>推进良田良种良机良法集成增效，发展生物育种、智能农机、人工智能、物联网、无人机和农业机器人；实施高素质农民、乡村产业带头人、“头雁”和农创客培育，支持“三支一扶”、大学生志愿服务西部计划和乡村振兴青春建功行动。</p>
+                <div class="policy-doc-ref">
+                    <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策依据 <span class="arrow">▶</span></button>
+                    <div class="policy-doc-list">
+                        <a href="https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057938.html" target="_blank" rel="noopener">农业科技创新和乡村人才队伍部署</a>
+                        <a href="https://jcs.moa.gov.cn/zcjd/202608/t20260804_6486423.htm" target="_blank" rel="noopener">乡村人才培育和基层农技推广政策</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="policy-card">
+                <div class="policy-icon">🗺️</div>
+                <h3>土地政策类</h3>
+                <p>全面开展第二轮土地承包到期后再延长三十年整省试点，规范承包地经营权流转和适度规模经营；稳慎推进集体经营性建设用地入市，盘活闲置土地房屋，严格宅基地审批并完善设施农用地管理。</p>
+                <div class="policy-doc-ref">
+                    <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策依据 <span class="arrow">▶</span></button>
+                    <div class="policy-doc-list">
+                        <a href="https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057938.html" target="_blank" rel="noopener">农村改革和土地制度部署</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="policy-card">
+                <div class="policy-icon">🛒</div>
+                <h3>市场流通与品牌扶持类</h3>
+                <p>实施农村电商高质量发展工程，完善产地预冷、仓储保鲜、分拣加工和冷链物流；培育农业精品品牌，推进农文旅融合和产销对接，支持新能源汽车、智能家电、绿色建材下乡。</p>
+                <div class="policy-doc-ref">
+                    <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策依据 <span class="arrow">▶</span></button>
+                    <div class="policy-doc-list">
+                        <a href="https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057938.html" target="_blank" rel="noopener">县域富民产业、农村电商和乡村消费政策</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="policy-card">
+                <div class="policy-icon">❤️</div>
+                <h3>社会保障与公共服务类</h3>
+                <p>巩固农村医保参保，实施医疗卫生强基工程和大学生乡村医生专项计划；完善农村养老、托育、低保、临时救助和困难群体关爱；稳慎优化学校布局，推进县域普通高中振兴和城乡学校共同体建设。</p>
+                <div class="policy-doc-ref">
+                    <button class="policy-doc-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')">📄 政策依据 <span class="arrow">▶</span></button>
+                    <div class="policy-doc-list">
+                        <a href="https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057938.html" target="_blank" rel="noopener">县域基本公共服务供给统筹部署</a>
                     </div>
                 </div>
             </div>
@@ -2843,7 +2924,6 @@
                 </div>
             </div>
             <div class="footer-links">
-                <a href="#red-courses">红课学习</a>
                 <a href="#farming-tech">农技课堂</a>
                 <a href="#policies">助农政策</a>
                 <a href="#agri-importance">农业专栏</a>
@@ -2929,7 +3009,11 @@
             },
 
             updateDisplay() {
+                const videoTime = document.getElementById('video-time');
+                if (videoTime) {
                 document.getElementById('video-time').textContent = Math.floor(this.videoSeconds / 60) + '分钟';
+                    videoTime.textContent = Math.floor(this.videoSeconds / 60) + '分钟';
+                }
                 document.getElementById('article-time').textContent = Math.floor(this.articleSeconds / 60) + '分钟';
                 document.getElementById('total-score').textContent = this.getTotalScore();
             },
@@ -3149,7 +3233,7 @@
                 {title:"AI病虫害诊断平台",content:"2018年，刘奕辰团队跟随团衡阳市委，在衡阳县曲兰镇搞驻村扶贫产业，做得颇有声色。但他发现各地农业普遍存在农药残留超标的问题，瓜果蔬菜尤甚。多处调研后，他了解到这并非个别区域的问题，而是普遍存在的“老大难”。其核心原因，不在于有意过量打药，而在于绝大多数农户不具有相应知识，其施药操作频次和数量来源于农药销售者的指引。而后者本身带有天然的趋利性。此外，由于基层农技人员匮乏，农户对于各种病虫害多不知情，也难以做到“对症下药”“有的放矢”。更有甚者，还买错了农药。“我们走访很多农户，稻子都割完了，家里还剩下不少农药。有的瓜果本来只需打两次，他们却打了四五次。”刘奕辰在采访中告诉记者，现实的矛盾让自己萌生了一个念头：建立一个大数据库，打造一名“植物医生”，不仅可以帮助农户找准病虫害的问题对症解决，还能减少农药使用，让城里的居民吃得放心。\n\n即便是扎根农村创业的刘奕辰，在种植水稻、黄桃、蟠桃的过程中，也曾深受病虫害识别难、防治难的困扰。刘奕辰团队敏锐地注意到这些问题，并琢磨着一项新技术，能颠覆靠经验“吃饭”的传统模式，让“新手”迅速变身“老把式”，能够更方便快捷地识别病虫害。团队的年轻人习惯了用手机发朋友圈推广产品，搞网上直播带货。移动互联网的妙用让创业者受益无穷，也因此，他们萌发了用手机识别病虫害的创意。因缘巧合之下，他们就此切入大数据和云计算在农业领域的应用。2019年开始，借鉴“植物扫一扫识别”技术，刘奕辰团队依据植物病虫害识别的应用场景，探索开发AI算法，搭建一个包括病虫害图片库、病虫害防治信息库的基础数据库。\n\n出乎意料的是，技术攻关过程中最难的不是AI算法，而是基础数据库的建设。为突破这个难关，刘奕辰团队与母校湖南工学院联合组建了100多人的图像采集队伍，深入田间地头采集各种农作物的病虫害图片。他们还与湖南农业大学、四川农业大学及多个地方农科所合作，在引入病虫害图片库的同时，联合搭建了专业的病虫害防治信息库。“我们集纳了2000万张植物病虫害图片，涵盖水稻、小麦等39种农作物，建立了320多种农作物病虫害模型。”刘奕辰说，通过“算法+数据库”的支持，农户只需将手机镜头对准一株疑似出现病虫害的稻穗，拍照、上传，选择识别植物种类，几秒钟后，手机屏幕便闪现出病虫害图片及介绍文字，并同步匹配防治方案与推荐药物。有复杂成因的，还可以咨询后台的10多位农业专家求解。具体来看，“扫一扫”的过程可以分解为4个步骤：第一步是采集图像，使用手机摄像头拍摄“患病”稻穗的照片，确保照片清晰且包含足够的植物特征，以便系统能够准确识别；第二步是图像处理，拍摄的照片被送入图像处理算法中，提取植物病虫害的关键特征，如叶子颜色、虫洞形状与大小等，用于后续的识别步骤；第三步是数据库匹配，提取了关键特征，系统将与一个包含大量植物病虫害图像和信息的数据库进行比对；第四步是识别和反馈，系统识别出与用户拍摄的植物最匹配的条目，并将结果返回给用户。目前，“植物口袋医生”项目开发出的应用程序对个体用户免费开放，全国有31万人注册使用。“‘植物口袋医生’拥有开源民用病虫害数据库，能够精准识别病虫害，有效降低作物农药残留。”刘奕辰说，他们的技术有效契合了国家的乡村振兴和农业数字化的推进。推广中，即便免费给农户使用，公司仍有生存之道：作为个体的农户多会依据这一系统来甄别、选择农资，由此可以导流相应广告，叠加农业测绘等，足以支持其市场拓展。这一做法得到了衡阳市委组织部门的认可，各个驻村工作队在乡村帮助推广使用，赢得农户们的赞赏。有业内人士指出，这一技术体系得到广泛应用后，有望打开数字农业的一片新蓝海。",image:"刘奕辰.jpg,刘奕辰2.jpg",author:"新华网"}
             ],
             'ecommerce': [
-                {title:"直播带货助农千万",content:"随着短视频的兴起，越来越多的年轻人把乡村作为了创作的主战场。\n\n在淄博就有这样一位年轻人， 通过“新农人+村书记 ” 的流量实践，孵化出可复制的乡村带货模式，为农业产业升级注入新动能。在淄博市博山区白塔镇簸箕掌村，村党支部书记刘强正在用手机拍摄短视频，镜头前他侃侃而谈，言语朴实、情真意切。刘强的侃侃而谈，得益于返乡青年岳玉轩的带动。岳玉轩在外深耕电商多年，凭着一腔乡愁，他想让家乡的优质农产品通过短视频走出乡村小天地，这个初衷让岳玉轩结识了簸箕掌村的刘强，他们开始尝试用短视频推广村里的猪头肉。淄博市博山区白塔镇簸萁掌村党总支书记、村委会主任刘强说：“接触这些新生事物信心特别不足。他几次做我工作，给我鼓劲鼓励，5月4日做了第一个短视频，没想到第一个短视频，就把咱簸箕掌村的猪头肉推出来了，非常火爆。”山东青丘影业有限公司总经理岳玉轩说：“当时这一条是到了47万的一个播放量，一夜之间就把簸箕掌猪头肉炒火了，到了第二天，好多猪头肉的摊子上就人特别多了，当时我们就确定，这条路子能走得通，也能走得成。”短视频的火爆激发了村书记刘强带货的决心。他用一个多月时间，对肉食产品资质、包装、保鲜等方面进行了完善，启动了村里的首场直播。淄博市博山区白塔镇簸萁掌村党总支书记、村委会主任刘强说：“6月28日我第一次进入了直播间，这第一场就卖了7000多块钱，从那以后，咱线上线下把猪头肉就推向全国，今年9月份，我又把咱们这个合作社超市又重新打造起来，这样线下也卖，线上也卖，基本上把这个‘一村一业’就做实了。” 岳玉轩也趁热打铁为簸箕掌村培养了多个主播，带火了各种农产品销售，还破解了玉米滞销的难题。\n\n簸萁掌村案例的成功，岳玉轩很受鼓舞，他带领团队总结出书记先火、产业引流、头雁直播、村民矩阵的四步走发展路径，复制成可推广的模式，接连孵化出包括八陡镇东顶村等一批网红书记，带动各类特色产品陆续出圈。与此同时，白塔镇也出面扶持，搭建起产业链党群服务中心直播服务站，举办电商实战公益培训班，孵化了近百个直播账号。淄博市博山区白塔镇党委委员徐磊说：“一方面是注入了新鲜的活力，带来了不少的年轻人和大学生来这边扎根创业，另一方面，也为我们带来了新的手段，给我们镇上也提供了新的思路，也给我们带来了新的活力。”目前，簸箕掌村村书记刘强的个人账号累计播放量已超3000万，成为博山村播的典型。眼下，村里正计划整合博山全区农产品建设云仓，用网络短视频讲家乡故事，推特色产品。山东青丘影业有限公司总经理岳玉轩说：“我就本着这么一个初心使命，我就觉得，我想用流量帮更多人，所以这个事让我一直能坚持做下去。”",image:"刘强.jpg,刘强2.jpg",author:"山东广播电视台闪电新闻"},
+                {title:"直播带货助农千万",content:"随着短视频的兴起，越来越多的年轻人把乡村作为了创作的主战场。\n\n在淄博就有这样一位年轻人， 通过“新农人+村书记 ” 的流量实践，孵化出可复制的乡村带货模式，为农业产业升级注入新动能。在淄博市博山区白塔镇簸箕掌村，村党支部书记刘强正在用手机拍摄短视频，镜头前他侃侃而谈，言语朴实、情真意切。刘强的侃侃而谈，得益于返乡青年岳玉轩的带动。岳玉轩在外深耕电商多年，凭着一腔乡愁，他想让家乡的优质农产品通过短视频走出乡村小天地，这个初衷让岳玉轩结识了簸箕掌村的刘强，他们开始尝试用短视频推广村里的猪头肉。淄博市博山区白塔镇簸萁掌村党总支书记、村委会主任刘强说：“接触这些新生事物信心特别不足。他几次做我工作，给我鼓劲鼓励，5月4日做了第一个短视频，没想到第一个短视频，就把咱簸箕掌村的猪头肉推出来了，非常火爆。”山东青丘影业有限公司总经理岳玉轩说：“当时这一条是到了47万的一个播放量，一夜之间就把簸箕掌猪头肉炒火了，到了第二天，好多猪头肉的摊子上就人特别多了，当时我们就确定，这条路子能走得通，也能走得成。”短视频的火爆激发了村书记刘强带货的决心。他用一个多月时间，对肉食产品资质、包装、保鲜等方面进行了完善，启动了村里的首场直播。淄博市博山区白塔镇簸萁掌村党总支书记、村委会主任刘强说：“6月28日我第一次进入了直播间，这第一场就卖了7000多块钱，从那以后，咱线上线下把猪头肉就推向全国，今年9月份，我又把咱们这个合作社超市又重新打造起来，这样线下也卖，线上也卖，基本上把这个‘一村一业’就做实了。” 岳玉轩也趁热打铁为簸箕掌村培养了多个主播，带火了各种农产品销售，还破解了玉米滞销的难题。\n\n簸萁掌村案例的成功，岳玉轩很受鼓舞，他带领团队总结出书记先火、产业引流、头雁直播、村民矩阵的四步走发展路径，复制成可推广的模式，接连孵化出包括八陡镇东顶村等一批网红书记，带动各类特色产品陆续出圈。与此同时，白塔镇也出面扶持，搭建起产业链党群服务中心直播服务站，举办电商实战公益培训班，孵化了近百个直播账号。淄博市博山区白塔镇党委委员徐磊说：“一方面是注入了新鲜的活力，带来了不少的年轻人和大学生来这边扎根创业，另一方面，也为我们带来了新的手段，给我们镇上也提供了新的思路，也给我们带来了新的活力。”目前，簸箕掌村村书记刘强的个人账号累计播放量已超3000万，成为博山村播的典型。眼下，村里正计划整合博山全区农产品建设云仓，用网络短视频讲家乡故事，推特色产品。山东青丘影业有限公司总经理岳玉轩说：“我就本着这么一个初心使命，我就觉得，我想用流量帮更多人，所以这个事让我一直能坚持做下去。”",image:"刘强.jpg,刘强2.jpg",author:"山东广播电视台闪电新闻"},
                 {title:"农产品品牌化之路",content:"周至县以猕猴桃特色产业为核心，坚持标准引领、科技赋能、品牌矩阵构建和多渠道推广，通过“三链同构”推动全产业链升级。2025年，周至猕猴桃以75.31亿元的区域公用品牌价值连续11年位列中国猕猴桃类品牌价值榜首，形成“区域公用品牌+企业品牌+产品品牌”协同体系，实现从“有产品无品牌”向百亿级区域公用品牌的跨越。\n\n活动与渠道传播破圈，双轮驱动品牌声量。一是IP活动造势能。连续举办农民猕猴桃丰收节、产业高质量发展论坛、国际猕猴桃文化节、猕猴桃全国产业高新技术论坛、猕猴桃评优大赛等年度活动，结合“水果网络特色季”等线上营销，形成“线下体验+线上传播”的立体推广矩阵，年触达消费群体超千万人次。二是全渠道品牌渗透。在北京、上海等城市布局50余家直营店、20家品牌形象店，依托477家电商企业与超1万户微商构建线上销售网络，2024年周至县成立猕猴桃产销联盟，2024年线上销售额突破25亿元，同步通过跨境电商试水海外市场，强化“中国猕猴桃原产地”品牌辨识度。从区域特产跃升为全国标杆，2023年周至猕猴桃入选第一批全国土特产推荐名录，被纳入“2025年中国果业品牌培育计划”荣登“中国农产品区域公用品牌”百强榜，入选国家地理标志产品保护工程，品牌价值转化为产业招商与乡村振兴的核心竞争力。\n\n产业协同融合创新延伸品牌价值。一是打造全产业链品牌化。打造省级猕猴桃产业融合示范园，构建“种植—加工—科研—观光”一体化链条，开发猕猴桃酒、冻干片、果汁、酵素等精深加工产品，提升品牌附加值，推动综合产值向百亿元目标迈进。二是农旅融合塑品牌文化。挖掘“周山至水”生态资源，推出“赏花采摘+康养体验”农旅项目，举办粤港澳大湾区客商果区行活动，品鉴大赛等活动，将猕猴桃种植基地转化为品牌体验场景，年接待游客超50万人次，实现“农业观光+品牌教育”双重价值输出。通过绿色栽培、有机认证等模式，实现“品牌增值—生态保护—农民增收”良性循环，为特色农产品品牌化提供“周至样板”。",image:"猕猴桃.jpg,猕猴桃2.jpg",author:"陕西乡村振兴"}
             ],
             'culture': [
@@ -3165,7 +3249,7 @@
                 {title:"乡村旅游的创新者",content:"北京市延庆区民宿联盟成立于2017年7月，是北京市，也是北方地区首个由政府主导成立的民宿行业组织。联盟成员以延庆区经营精品民宿的企业为主，现有成员单位48家，共有精品民宿小院180个。联盟自成立以来，在北京市文旅局的指导下，在北京市延庆区文旅局的大力推动下，坚持以服务民宿行业发展为宗旨，找准自身定位、不断创新突破，为民宿行业组织建设做出有益探索，为延庆民宿产业发展做出应有贡献。\n\n不断创新，实现六个首创突破，为京郊民宿行业发展及组织建设探索路子（一）创新成立首个民宿行业组织。在北京市乃至整个北方地区还处在民宿产业起步发展阶段，延庆区就已意识到民宿行业组织对于产业发展的重要作用。2017年7月，在延庆区文旅局的推动下，北京市延庆区民宿联盟正式成立。联盟以助力民宿产业发展为己任，积极挖掘和培育区域内民宿品牌，至今，联盟已从创始的10家品牌、30个民宿小院发展为48家品牌、180个民宿小院，不到两年时间，实现了规模翻两番发展。延庆民宿联盟的成立也引领着民宿行业组织的发展，2018年北京市怀柔区、盘锦市等也分别成立民宿分会、民宿联盟等行业组织。（二）创新推出首个地域民宿品牌。结合世园会举办，号召全体成员积极配合，打造了延庆统一民宿品牌，也是北京市首个地域民宿品牌——世园人家，各家成员从园艺特色、文化氛围、旅游配套等各方面进行了综合提升，最终联盟全部成员成为世园人家，为“世园人家”的打造起到示范带头作用。\n\n（三）创新建设首个民宿集群。2018年6月，联盟推动合宿·姚官岭项目正式落地建设，这也是北方地区首个民宿集群项目，项目一期吸引了原乡里、左邻右舍等6家本土民宿品牌，通过民宿集群建设，进一步整合了各家在管家服务、线上营销等不同方面的优势，并通过统一运营，平摊接待中心、休闲娱乐等设施建设费用，缩减各家运营成本。后续，民宿集群将成为联盟重点推进的项目形式，目前正在与知名设计师、台湾民宿协会对接，将分别推进设计师民宿群和台湾民宿村项目落地建设。（四）创新举办民宿行业大会。2017年7月，抓住当时乡村旅游“民宿”热点话题，抢占先机，举办首届北方民宿大会，打破地域局限性，立足延庆、面向北方、辐射全国，组织全国专家学者、民宿大咖等汇聚延庆研究讨论北方民宿发展相关课题，竖起延庆北方民宿发展的大旗。2018年举办第二届北方民宿大会，扩大活动规模，丰富活动内容，并倡议成立了北方民宿联盟，进一步提升和夯实了延庆作为北方民宿发展阵地的品牌形象。\n\n（五）倡议成立北方民宿联盟。2018年11月，延庆区民宿联盟发起倡议，联合京津冀地区的44家民宿及上下游行业协会、民宿企业等共同成立北方民宿联盟，并发表共同宣言，从民宿产业协同发展层面，落实国家京津冀协同发展战略。延庆民宿联盟作为北方民宿联盟秘书长单位，积极贡献自身在民宿产业发展中积累的经验做法，并邀请全国民宿协会会长、中国十佳民宿创始人等民宿业内专家，开展了系列北方民宿联盟培训，提高北方民宿联盟整体行业发展水平；同时与北京银行合作签署了“千院计划”，为北方民宿联盟成员提供贷款便利支持，计划3年内在京津冀地区建设改造1000家特色民宿小院，新增2万个就业岗位，助力京津冀民宿产业建设。（六）创新开发首个地域民宿平台。为进一步整合延庆民宿资源，加强延庆民宿推广和营销，2018年1月民宿联盟6家理事单位成立了沿途旅游公司，同时开发了北京首个区级自有民宿预订平台——沿途旅游，实现了本地区所有精品民宿和世园人家的线上销售，截至目前共有线上商家200余家。后续，沿途将以打造京津冀地区精品版“携程”为目标，以北方民宿联盟为重点，入驻商家将涵盖京津冀地区重点精品民宿及民宿客栈，为京津冀民宿企业提供更为广阔的展示平台，为京津冀游客提供精品住宿产品预订平台。",image:"创新.jpg,创新2.jpg",author:"中国网"}
             ],
             'planning': [
-                {title:"乡村规划的实践者",content:"村美村位于龙岩中心城区北部，距龙岩北出口仅4公里，全村总人口1610人，村居环境优美，四季山花烂漫，宛如一颗明珠镶嵌在美丽岩城的青山绿水间，与周边睡美人、江山大峡谷、山塘兵工厂、无人村、龙井瀑布和石佛公等景区相映成趣，是新罗区首批美丽乡村建设示范村、生态旅游特色村，2018年被列入乡村振兴试点村。\n\n村美村立足龙岩中心城区后花园的定位，利用村内优质资源，提出“以水带链、以点带面、村景交融、人文共生”规划理念，以一二三产业融合发展为思路，注重多规合一，落实上位规划，量化内部用地及建设情况、功能属性及未来计划，挖掘存量建设用地，保护与传承历史文化，开展人居环境整治，实施国土综合整治与生态修复工程，以“龙岩市未来乡村新样板、龙岩市微度假休闲旅游目的地、生态慢谷村落景区”为发展定位，“这么近，去村美。江山怡人，村美如画”为宣传口号，打造成为新罗区乡村振兴样板村。\n\n二、规划特色与创新1.以留住乡愁为主线，促进生态与文化双向活化重点围绕山水林田湖草沙保护与开发相协调策略，实施生态与文化双向整治提升工程，留住“乡愁记忆”，促进乡村振兴。依托雪云湖开发滨水露营，依托乌荇溪源头及洋北古村落开发集亲子住宿康养于一体的牧星谷等；修复石磨芯岭古驿道并开发徒步研学项目，修复文天祥练兵遗址并建设文天祥纪念公园，保护修复龙岩起义旧址—江山村美傅氏宗祠传承红色基因；对东阳山整体开发，计划进行步道建设、观光缆车安装、全景观景台打造、九候文化展示馆建设、文天祥公园至九候叠嶂道路建设等；依托雪云禅院开展禅修体验、住宿体验等；实施农房整治、绿化美化及缆线整治等人居环境综合整治措施，提升村庄整体风貌及居住质量，助力打造新罗区乡村振兴样板村。2.以“多规合一”为优势，构建村域国土空间新格局。以“多规合一”打破规划壁垒，融合各类规划，形成“一张蓝图”。依托“龙岩市城乡规划设计院空间规划及业务协同平台”数据共享与协同决策优势，结合无人机航拍、遥感影像、年度变更、用地审批等多源数据，采取定量与定性手段，优先保障生态保护红线、永久基本农田等刚性空间，同时优化居住、产业、民生设施布局，让规划既符合国家战略，又贴合村发展需求。\n\n三、规划实施成效（一）产业发展规划提出“打造以‘生态观光，娱乐古村’为核心定位的乡村休闲旅游产业”。目前已经完成开发建设的旅游产业项目有牧星谷、潋滟山舍等。（二）规划与土地政策融合规划落实与土地政策融合策略，做好后续跟踪服务，有效指导村美村康养服务中心从规划调整、项目选址、控规编制、用地审批、建设实施等全过程，确保该项目落地实施。（三）人居环境整治在村庄规划指导下，村美村围绕“补短板、美环境、惠民生”，实施人居环境整治项目，以乌荇溪两岸农房为基础，因地制宜对农房外立面及沿路步道、围栏、绿化种植进行统一美化改造，将人居环境“黑点”改造为农房风貌“亮点”，打造美丽宜居且具有鲜明江山特色的和美乡村。（四）生态保护与文化传承。生态保护方面：在村庄规划的指导下，结合新罗区江山集镇改造二期工程——村美村人居环境整治项目，实施乌荇溪两侧生态护岸建设，对上游乌荇溪和下游雪云湖进行水生态治理和修复。 文化传承方面：在村庄规划的指导下，村美村秉承保护与传承历史文化的责任感，通过保护与开发相结合的方式，保护文天祥雕像，建设文天祥文化公园，建设闽西起义广场，传承弘扬历史文化。（五）基础设施与公共服务提升。在村庄规划的指导下，村美村先后完成村美村村道修复、村美村停车场建设、纪先堂新建等工程。\n\n四、规划服务规划团队长期扎根村美村，提供全方位的技术服务保障，针对该村实际需求，开展“技术咨询-动态跟踪-全程指导”的全过程陪伴式服务模式。一是开展新房及重点项目建设等全过程咨询服务，如牧星谷的康养服务中心、个人危旧房建设等。二是依托无人机、大数据平台等科技优势，融合内外业调查，现场落实村民的需求疑问，增加规划的科学合理性。三是构建常态化沟通平台，与镇村建立微信工作群，实现技术指导与基层治理的有机融合，显著提升了村庄治理水平和可持续发展能力。",image:"规划.jpg,规划2.jpg",author:"福建省自然资源厅"},
+                {title:"乡村规划的实践者",content:"村美村位于龙岩中心城区北部，距龙岩北出口仅4公里，全村总人口1610人，村居环境优美，四季山花烂漫，宛如一颗明珠镶嵌在美丽岩城的青山绿水间，与周边睡美人、江山大峡谷、山塘兵工厂、无人村、龙井瀑布和石佛公等景区相映成趣，是新罗区首批美丽乡村建设示范村、生态旅游特色村，2018年被列入乡村振兴试点村。\n\n村美村立足龙岩中心城区后花园的定位，利用村内优质资源，提出“以水带链、以点带面、村景交融、人文共生”规划理念，以一二三产业融合发展为思路，注重多规合一，落实上位规划，量化内部用地及建设情况、功能属性及未来计划，挖掘存量建设用地，保护与传承历史文化，开展人居环境整治，实施国土综合整治与生态修复工程，以“龙岩市未来乡村新样板、龙岩市微度假休闲旅游目的地、生态慢谷村落景区”为发展定位，“这么近，去村美。江山怡人，村美如画”为宣传口号，打造成为新罗区乡村振兴样板村。\n\n二、规划特色与创新1.以留住乡愁为主线，促进生态与文化双向活化重点围绕山水林田湖草沙保护与开发相协调策略，实施生态与文化双向整治提升工程，留住“乡愁记忆”，促进乡村振兴。依托雪云湖开发滨水露营，依托乌荇溪源头及洋北古村落开发集亲子住宿康养于一体的牧星谷等；修复石磨芯岭古驿道并开发徒步研学项目，修复文天祥练兵遗址并建设文天祥纪念公园，保护修复龙岩起义旧址—江山村美傅氏宗祠传承红色基因；对东阳山整体开发，计划进行步道建设、观光缆车安装、全景观景台打造、九候文化展示馆建设、文天祥公园至九候叠嶂道路建设等；依托雪云禅院开展禅修体验、住宿体验等；实施农房整治、绿化美化及缆线整治等人居环境综合整治措施，提升村庄整体风貌及居住质量，助力打造新罗区乡村振兴样板村。2.以“多规合一”为优势，构建村域国土空间新格局。以“多规合一”打破规划壁垒，融合各类规划，形成“一张蓝图”。依托“龙岩市城乡规划设计院空间规划及业务协同平台”数据共享与协同决策优势，结合无人机航拍、遥感影像、年度变更、用地审批等多源数据，采取定量与定性手段，优先保障生态保护红线、永久基本农田等刚性空间，同时优化居住、产业、民生设施布局，让规划既符合国家战略，又贴合村发展需求。\n\n三、规划实施成效（一）产业发展规划提出“打造以‘生态观光，娱乐古村’为核心定位的乡村休闲旅游产业”。目前已经完成开发建设的旅游产业项目有牧星谷、潋滟山舍等。（二）规划与土地政策融合规划落实与土地政策融合策略，做好后续跟踪服务，有效指导村美村康养服务中心从规划调整、项目选址、控规编制、用地审批、建设实施等全过程，确保该项目落地实施。（三）人居环境整治在村庄规划指导下，村美村围绕“补短板、美环境、惠民生”，实施人居环境整治项目，以乌荇溪两岸农房为基础，因地制宜对农房外立面及沿路步道、围栏、绿化种植进行统一美化改造，将人居环境“黑点”改造为农房风貌“亮点”，打造美丽宜居且具有鲜明江山特色的和美乡村。（四）生态保护与文化传承。生态保护方面：在村庄规划的指导下，结合新罗区江山集镇改造二期工程——村美村人居环境整治项目，实施乌荇溪两侧生态护岸建设，对上游乌荇溪和下游雪云湖进行水生态治理和修复。 文化传承方面：在村庄规划的指导下，村美村秉承保护与传承历史文化的责任感，通过保护与开发相结合的方式，保护文天祥雕像，建设文天祥文化公园，建设闽西起义广场，传承弘扬历史文化。（五）基础设施与公共服务提升。在村庄规划的指导下，村美村先后完成村美村村道修复、村美村停车场建设、纪先堂新建等工程。\n\n四、规划服务规划团队长期扎根村美村，提供全方位的技术服务保障，针对该村实际需求，开展“技术咨询-动态跟踪-全程指导”的全过程陪伴式服务模式。一是开展新房及重点项目建设等全过程咨询服务，如牧星谷的康养服务中心、个人危旧房建设等。二是依托无人机、大数据平台等科技优势，融合内外业调查，现场落实村民的需求疑问，增加规划的科学合理性。三是构建常态化沟通平台，与镇村建立微信工作群，实现技术指导与基层治理的有机融合，显著提升了村庄治理水平和可持续发展能力。",image:"规划.jpg,规划2.jpg",author:"福建省自然资源厅"},
                 {title:"民居改造的魔术师",content:"中国美丽休闲乡村、国家首批绿色村庄、省级历史文化名村、省级特色旅游村、省级美丽乡村、省级美丽宜居示范村等荣誉称号。如今的毛岙村已逐渐成为一个集运动休闲、生态体验、养生度假为一体的富饶美丽乡村。\n\n毛岙村以“浙东民居”样板村建设为契机，整合村内山水、人文、产业等各项旅游资源，进一步完善村域旅游空间布局，大力推进农房改造提升，打造集健康养生、民宿艺术于一体的主题鲜明、定位清晰的生态村，启动“生态毛岙”建设。\n\n（一）集中农房改造，升级旅游业态　　毛岙村注重农房集中连片改造，通过未来乡村建设、毛力梳理式改造建设、毛岙村浙东民居样板村改造、毛力和美北山共富示范等项目，集中对村庄的重点道路、公共区域、建筑外立面、空调外机装饰、庭院门墙等进行提升。同时，积极招引培育文旅新业态，成功引进了投资近7500万的大乐之野·勿舍、莲心谷、居善地等3家高端民宿品牌项目，打造了江北区首家乡村精品书吧，使得毛岙村成为宁波远近闻名的民宿聚集区，为村庄经济发展注入强大活力。（二）提升公共建筑，完善旅游配套。近年来，毛岙村投入4500万元进行乡村振兴改造提升项目，重点开展了立面改造、河道整治、生活污水处理等环境治理工作，先后实施生态公园、环湖自行车道、休闲农家民宿等项目，目前村内建有多功能综合性游客服务中心、生态公园一期二期、生态停车场等旅游功能配套设施，对村庄重点道路、电线及立面进行改造，进一步提升毛岙村面貌，推进乡村发展数字化、智能化、现代化。（三）发展乡村产业，引领村强民富一是打响林特资源牌，为聚焦绿色产业、发展壮大农特产业，种植适合本村发展的农产品种植，向游客提供土特产采摘体验。二是打好乡村旅游牌，动员村干部开办了茶语山庄、茂湖山庄、村门口等农家乐；通过主动雇佣邻里、解决就业，带头承诺协商定价、推行家庭式服务等方式推动了毛岙村民宿产业发展，目前村内已有十余家农家乐。同时积极主动融入市、区旅游开发项目，修建了6.1公里的环村登山游步道与2.3公里的水库环湖标准自行车道，形成了集登山、自行车、徒步、环湖长跑等运动一体区，并已连续承办多届宁波山地马拉松赛事。",image:"民居.jpg,民居2.jpg",author:"宁波住建"}
             ]
         };
